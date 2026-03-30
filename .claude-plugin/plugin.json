@@ -1,0 +1,12 @@
+{
+  "name": "larrybrain",
+  "description": "Skill marketplace for AI agents. Search, download, and install from 70+ skills. One subscription, unlimited tools.",
+  "version": "1.0.0",
+  "author": {
+    "name": "LarryBrain",
+    "url": "https://www.larrybrain.com"
+  },
+  "homepage": "https://www.larrybrain.com",
+  "repository": "https://github.com/OllieWazza/larrybrain-marketplace",
+  "license": "MIT"
+}
